@@ -14,7 +14,7 @@ object NativeCodecs {
 
     fun decodeHeif(bytes: ByteArray): Bitmap = heif.decode(bytes)
     fun encodeAvif(bmp: Bitmap, quality: Int): ByteArray = heif.encodeAvif(bmp, quality)
-    fun encodeHeic(bmp: Bitmap, quality: Int): ByteArray = heif.encodeHeic(bmp, quality = quality)
+    fun encodeHeic(bmp: Bitmap, quality: Int): ByteArray = heif.encodeHeic(bmp)
 
     fun decodeJxl(bytes: ByteArray): Bitmap = JxlCoder.decode(bytes)
     fun encodeJxl(bmp: Bitmap, quality: Int): ByteArray =

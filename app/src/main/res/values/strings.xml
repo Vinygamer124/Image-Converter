@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Image Converter</string>
+    <string name="empty_title">Convert images in bulk</string>
+    <string name="empty_desc">Pick many images at once and convert them to JPEG, PNG, WebP, AVIF, HEIC, JPEG XL, BMP, TIFF, ICO, QOI or PDF.</string>
+    <string name="pick_images">Pick images</string>
+    <string name="add_more">Add</string>
+    <string name="clear_all">Clear all</string>
+    <plurals name="selected_count">
+        <item quantity="one">%d image selected</item>
+        <item quantity="other">%d images selected</item>
+    </plurals>
+    <string name="section_format">Output format</string>
+    <string name="section_quality">Quality</string>
+    <string name="quality_value">%1$d%%</string>
+    <string name="lossless_note">Lossless format – quality setting is not used.</string>
+    <string name="section_size">Max side length</string>
+    <string name="size_original">Original</string>
+    <string name="merge_pdf">Merge all images into one PDF</string>
+    <string name="pdf_hint">Large images make heavy PDFs – limit the max side to shrink them.</string>
+    <string name="section_output">Save to</string>
+    <string name="output_default">Pictures/ImageConverter (PDF: Download/ImageConverter)</string>
+    <string name="choose_folder">Choose folder</string>
+    <string name="use_default">Use default</string>
+    <string name="convert">Convert</string>
+    <string name="converting">Converting…</string>
+    <string name="cancel">Cancel</string>
+    <string name="result_title">Conversion finished</string>
+    <string name="result_summary">%1$d of %2$d images converted</string>
+    <string name="result_size">%1$s → %2$s (%3$s)</string>
+    <string name="result_failed_title">Failed (%1$d)</string>
+    <string name="share">Share</string>
+    <string name="close">Close</string>
+    <string name="remove_desc">Remove</string>
+    <string name="done_desc">Converted</string>
+    <string name="failed_desc">Failed</string>
+</resources>

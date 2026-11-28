@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chuyển đổi ảnh</string>
+    <string name="empty_title">Chuyển đổi ảnh hàng loạt</string>
+    <string name="empty_desc">Chọn nhiều ảnh cùng lúc rồi chuyển sang JPEG, PNG, WebP, AVIF, HEIC, JPEG XL, BMP, TIFF, ICO, QOI hoặc PDF.</string>
+    <string name="pick_images">Chọn ảnh</string>
+    <string name="add_more">Thêm</string>
+    <string name="clear_all">Xoá tất cả</string>
+    <plurals name="selected_count">
+        <item quantity="other">Đã chọn %d ảnh</item>
+    </plurals>
+    <string name="section_format">Định dạng đầu ra</string>
+    <string name="section_quality">Chất lượng</string>
+    <string name="quality_value">%1$d%%</string>
+    <string name="lossless_note">Định dạng không mất dữ liệu – không dùng chất lượng.</string>
+    <string name="section_size">Cạnh dài tối đa</string>
+    <string name="size_original">Gốc</string>
+    <string name="merge_pdf">Gộp tất cả ảnh vào một file PDF</string>
+    <string name="pdf_hint">Ảnh lớn sẽ làm PDF rất nặng – hãy giới hạn cạnh dài để giảm dung lượng.</string>
+    <string name="section_output">Lưu vào</string>
+    <string name="output_default">Pictures/ImageConverter (PDF: Download/ImageConverter)</string>
+    <string name="choose_folder">Chọn thư mục</string>
+    <string name="use_default">Dùng mặc định</string>
+    <string name="convert">Chuyển đổi</string>
+    <string name="converting">Đang chuyển đổi…</string>
+    <string name="cancel">Huỷ</string>
+    <string name="result_title">Đã chuyển đổi xong</string>
+    <string name="result_summary">Đã chuyển %1$d/%2$d ảnh</string>
+    <string name="result_size">%1$s → %2$s (%3$s)</string>
+    <string name="result_failed_title">Lỗi (%1$d)</string>
+    <string name="share">Chia sẻ</string>
+    <string name="close">Đóng</string>
+    <string name="remove_desc">Xoá</string>
+    <string name="done_desc">Đã chuyển</string>
+    <string name="failed_desc">Lỗi</string>
+</resources>
